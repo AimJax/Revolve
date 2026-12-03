@@ -395,3 +395,100 @@ The following decisions extend the current concept:
 - Contextual actions are conditional on both the character's circumstances and what the character knows.
 - Discovery reveals leads and possibilities; it does not guarantee access, cooperation, or success.
 - Some content may remain undiscovered if the player never follows the relevant leads.
+
+
+## 14. NPC autonomy and independent lives
+
+### 14.1 NPCs are people in the simulation, not player services
+
+NPCs should have lives that matter independently of the player. They do not exist solely to provide quests, dialogue, services, or reactions when the player is nearby. Their routines and decisions continue to be driven by their own circumstances.
+
+An NPC may have work, relationships, obligations, ambitions, financial problems, personal habits, and conflicts. They can make plans, change their minds, make mistakes, and experience consequences whether or not the player is involved.
+
+The player may influence an NPC's life, but should not be the reason that NPC has a life in the first place.
+
+### 14.2 Goal-driven autonomy (established direction)
+
+The intended foundation is **independently goal-driven NPCs**.
+
+NPCs have personal goals and make decisions based on their needs, responsibilities, resources, relationships, personality, knowledge, and current circumstances. Their plans can change when circumstances change. They can fail to achieve goals, choose poorly, create new problems, or resolve existing ones.
+
+This is the chosen design direction over purely schedule-driven NPCs. Schedules remain useful as routines and constraints, but should not be the complete explanation for NPC behavior.
+
+Fully autonomous, highly complex life simulation remains a possible long-term ambition, not a requirement for the initial implementation. The first goal is believable goal-driven behavior within a manageable scope.
+
+### 14.3 NPC decision context
+
+An NPC's decisions may be influenced by:
+
+- **Needs and condition:** Rest, hunger, health, comfort, stress, and other relevant needs.
+- **Responsibilities:** Work shifts, rent, bills, appointments, dependants, and promises.
+- **Personal goals:** Short-term tasks and longer-term ambitions.
+- **Relationships:** Trust, affection, resentment, obligations, and social pressure.
+- **Personality:** Traits such as patience, impulsiveness, caution, generosity, or risk tolerance.
+- **Knowledge and beliefs:** What the NPC knows, suspects, misunderstands, or falsely believes.
+- **Resources and constraints:** Money, possessions, housing, employment, time, and access.
+- **Recent events and memories:** Experiences that meaningfully alter priorities or behavior.
+
+These factors should inform decisions rather than appear only as decorative statistics. They do not all need visible meters or constant numerical updates.
+
+### 14.4 Plans, mistakes, and consequences
+
+NPCs should be able to form plans and attempt to carry them out over time. Plans are not guaranteed scripts: they can be interrupted, abandoned, delayed, or changed by new information and circumstances.
+
+NPCs can make mistakes. They may overspend, miss work, trust the wrong person, misjudge a situation, damage a relationship, or make an impulsive choice. These outcomes should arise from their decision context and the simulation, not from arbitrary events inserted only to create drama.
+
+Consequences should connect to later behavior. For example, an NPC who misses work after a difficult night may receive a warning, become worried about their job, change their spending, or look for other work. The exact chain depends on the world state and the NPC's subsequent decisions.
+
+### 14.5 Limited knowledge and subjective beliefs
+
+NPCs must not have perfect knowledge of the world. Each character should act on information available to them, which may be incomplete, outdated, mistaken, or deliberately deceptive.
+
+NPCs may:
+- Hear rumors and misunderstand what they mean.
+- Form incorrect assumptions about other people.
+- Keep secrets or lie.
+- Learn information through their own interactions and observations.
+- Remember important events selectively.
+- Change their beliefs when they encounter convincing new information.
+
+The simulation should distinguish objective world facts from what an individual NPC believes. A character should not act on information they have no plausible way of knowing.
+
+### 14.6 Relationships and social ripple effects
+
+NPC relationships should evolve through interactions and events, including interactions that do not involve the player. One NPC's decision can affect partners, friends, family, coworkers, or other people in their social circle.
+
+This creates the possibility of emergent stories: arguments, reconciliations, favors, betrayals, job referrals, rumors, and conflicts can develop from NPC-to-NPC activity. These events should be grounded in existing relationships, knowledge, goals, and circumstances.
+
+### 14.7 Simulation continuity when the player is absent
+
+NPC lives should continue when the player is elsewhere or not interacting with them. The world should be able to resolve relevant changes during elapsed time and present their consequences when the player encounters them again.
+
+The player does not automatically receive a complete report of everything that happened. They may learn about changes by speaking to people, observing circumstances, receiving messages, or finding evidence. This preserves the distinction between what happened in the world and what the player knows happened.
+
+The exact background simulation frequency and optimization strategy remain technical design questions. The design requirement is continuity and believable outcomes, not necessarily simulating every NPC at maximum detail every second.
+
+### 14.8 Prototype scope
+
+For the first implementation, use a small cast of NPCs with a limited but coherent set of:
+- Personal goals and responsibilities.
+- Daily routines and availability.
+- Needs and resources that matter to their goals.
+- Relationships with a few other characters.
+- Selective memories and limited knowledge.
+- Decisions that can change plans and produce persistent consequences.
+
+Prioritize a few believable decision loops over a large number of shallow NPCs. The system should demonstrate that NPCs can independently pursue goals, encounter setbacks, adapt, and affect one another without requiring constant player involvement.
+
+## 15. Updated design decisions
+
+The NPC simulation direction established so far:
+
+- NPCs have independent lives and are not merely services or quest providers for the player.
+- The chosen foundation is goal-driven autonomy: NPCs make decisions based on their own circumstances and priorities.
+- Schedules provide routines and constraints, but do not fully determine behavior.
+- NPCs can make mistakes, fail at plans, change priorities, and experience lasting consequences.
+- NPCs have limited and potentially incorrect knowledge; they should not act on facts they could not plausibly know.
+- Relationships and events can evolve between NPCs without player involvement.
+- NPC lives continue while the player is absent, while the player only learns about events through plausible channels.
+- Fully autonomous, highly complex simulation is a long-term ambition; the prototype should prove a small, believable version first.
