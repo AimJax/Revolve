@@ -326,3 +326,72 @@ The following points are established by the current concept discussion:
 ---
 
 *This document is a starting point, not a locked specification. Update it as design decisions are discussed and tested.*
+
+
+## 12. Discovery, knowledge, and hidden opportunities
+
+### 12.1 The world is larger than the player's knowledge
+
+The simulation and the player's knowledge must be treated as separate layers.
+
+People, places, activities, services, connections, and opportunities can exist in the world without being known to the player. The game should not automatically expose every available system or action just because the underlying simulation contains it.
+
+The player discovers the world through play: conversations, observation, exploration, experimentation, finding objects, overhearing information, witnessing events, and following leads. Some content may remain undiscovered for an entire playthrough.
+
+This means two players can inhabit the same simulated world but encounter different parts of it because they pursued different leads and developed different knowledge.
+
+### 12.2 Discovery unlocks awareness, not guaranteed success
+
+Discovery should add relevant knowledge, contacts, leads, or actions to the player's available context. It does not guarantee that an opportunity will work, that another character will cooperate, or that the player has the resources to act on it.
+
+For example, asking an unfamiliar person about a local connection might reveal a name or lead only if the conversation and circumstances support it. The player may then need to find that person, build trust, or meet other requirements.
+
+### 12.3 Situational action availability
+
+An action should appear only when it is both contextually relevant and known or reasonably discoverable by the player character.
+
+Availability can depend on:
+- **Inventory and equipment:** What the player is carrying or has access to.
+- **Location and situation:** Where the player is and what is happening.
+- **Knowledge:** What the character has learned, noticed, or been told.
+- **Capabilities and condition:** Skills, health, physical ability, and other character state.
+- **Relationships and contacts:** Who the player knows and the current state of those connections.
+- **World state:** Timing, schedules, security, ownership, active events, and other conditions.
+
+A convenience store interaction illustrates this principle. Ordinary shopping and conversation options may be visible by default. A more extreme option, such as attempting a robbery, should not be surfaced unless the character's circumstances make that possibility available—for example, because they are carrying a relevant weapon. Even then, selecting it begins an uncertain action with serious possible consequences; it does not guarantee success.
+
+Similarly, a player who never asks the right questions, follows relevant leads, or encounters the right people may never discover a particular underground contact or activity. The game should not reveal that content through a global menu or unsolicited tutorial.
+
+### 12.4 Discovery channels
+
+Discovery should not be limited to dialogue choices. Possible channels include:
+- Direct conversations and carefully chosen questions.
+- Observing people, objects, routines, and environmental details.
+- Overhearing conversations or being told information indirectly.
+- Finding notes, messages, objects, or other evidence.
+- Witnessing events as they happen.
+- Exploring locations and returning at different times.
+- Learning through previous attempts and their consequences.
+
+The game should make discoveries legible without over-explaining hidden systems. A clue can create curiosity or a lead without immediately revealing every step that follows.
+
+### 12.5 Design rule: do not confuse possibility with awareness
+
+When generating choices, the game should consider at least three distinct questions:
+
+1. **Does this action exist in the simulation?**
+2. **Does the player character know enough to consider or attempt it?**
+3. **Are the action's immediate requirements currently satisfied?**
+
+Only actions that pass the relevant awareness and availability checks should normally be shown. The optional free-action mechanism may let players test an idea they have conceived themselves, but it must still validate knowledge, requirements, and world rules. It must not expose hidden content or grant knowledge the character has not acquired.
+
+## 13. Updated design decisions
+
+The following decisions extend the current concept:
+
+- The player's knowledge is separate from the full state of the simulated world.
+- The game should not reveal every activity, contact, location, or opportunity through menus or tutorials.
+- Players discover content organically through dialogue, observation, exploration, experimentation, objects, overheard information, and events.
+- Contextual actions are conditional on both the character's circumstances and what the character knows.
+- Discovery reveals leads and possibilities; it does not guarantee access, cooperation, or success.
+- Some content may remain undiscovered if the player never follows the relevant leads.
